@@ -1,0 +1,38 @@
+#include "group.hpp"
+
+void Group::setId(int id)
+{
+    this->id = id;
+}
+
+void Group::setName(string name)
+{
+    this->name = name;
+}
+
+void Group::setDesc(string desc)
+{
+    this->desc = desc;
+}
+
+
+int Group::getId()const
+{
+    return this->id;
+}
+
+string Group::getName()const
+{
+    return this->name;
+}
+
+
+string Group::getDesc()const
+{
+    return this->desc;
+}
+
+vector<GroupUser>& Group::getUsers()
+{
+    return this->users;
+}
